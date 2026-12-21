@@ -7,6 +7,8 @@ from dotenv import load_dotenv
 
 RAIZ = Path(__file__).resolve().parent.parent
 load_dotenv(RAIZ / ".env")
+# API do Google AI Studio (não Vertex), sem depender de variável no .env.
+os.environ.setdefault("GOOGLE_GENAI_USE_VERTEXAI", "FALSE")
 
 DADOS = RAIZ / "dados"
 ESTADO = RAIZ / "estado"

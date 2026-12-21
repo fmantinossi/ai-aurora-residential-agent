@@ -34,6 +34,6 @@ uv run python -m aurora.restaurar   # restaura reservas, visitantes e apaga sess
 uv run python -m aurora             # sobe a API em http://localhost:8000
 ```
 
-Variáveis do `.env`: `GOOGLE_API_KEY`, `GOOGLE_GENAI_USE_VERTEXAI=FALSE`, `AURORA_MODEL` (padrão `gemini-3.5-flash-lite`). Não há serviço externo: o armazenamento é SQLite em `estado/`.
+Variáveis do `.env`: `GOOGLE_API_KEY` (obrigatória) e `AURORA_MODEL` (padrão `gemini-3.5-flash-lite`). Não há serviço externo: o armazenamento é SQLite em `estado/`.
 
 Roteiro de verificação do avaliador (passos 1 a 14): `uv run python scripts/fluxo.py` com a API no ar.
